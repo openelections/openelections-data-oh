@@ -1,4 +1,4 @@
-precinct code,precinct name,candidate,county,district,office,votes
+precinct_code,precinct_name,candidate,county,district,office,votes
 AAA,0101 BRATTON TWP,"Kasich, John",Adams,,Governor/Lieutenant Governor,317.0
 AAB,0201 CEDAR MILLS,"Kasich, John",Adams,,Governor/Lieutenant Governor,96.0
 AAC,0301 LYNX,"Kasich, John",Adams,,Governor/Lieutenant Governor,117.0

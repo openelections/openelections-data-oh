@@ -1,4 +1,4 @@
-precinct code,precinct name,candidate,district,office,party,votes,number,county
+precinct_code,precinct_name,candidate,district,office,party,votes,number,county
 ABO,20LOUD1,Neil Patel,19,State Senate,D,76.0,3,Ashland
 ABK,21PVILLE,Neil Patel,19,State Senate,D,59.0,3,Ashland
 ABI,22GREEN1,Neil Patel,19,State Senate,D,55.0,3,Ashland

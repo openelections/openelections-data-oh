@@ -1,4 +1,4 @@
-county,precinct name,precinct code,office,district,party,candidate,votes
+county,precinct_name,precinct_code,office,district,party,candidate,votes
 Franklin,COLS 01-B,AAO,State Representative,17,Democratic,Adam C. Miller,13
 Franklin,COLS 10-A,ABZ,State Representative,17,Democratic,Adam C. Miller,221
 Franklin,COLS 10-B,ACA,State Representative,17,Democratic,Adam C. Miller,126

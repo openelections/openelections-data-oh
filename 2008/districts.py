@@ -1,7 +1,7 @@
 import pandas as pd
 
 def scrape_districts():
-    district_df = pd.DataFrame(columns=['County', 'District'])
+    district_df = pd.DataFrame(columns=['county', 'district'])
     url = 'https://www.sos.state.oh.us/sos/elections/Research/electResultsMain/2008ElectionResults/pdusrep.aspx'
     df = pd.read_html(url)[0]
     df.columns = ['county', 'candidate1', 'candidate2',
@@ -20,14 +20,14 @@ def scrape_districts():
         df_ = df_.dropna(axis=1)
         df_['county'] = df_['county'].str.rstrip(' **')
         for row in df_.iterrows():
-            district_df = district_df.append({'County': row[1]['county'], 'District': split + 1}, ignore_index=True)
+            district_df = district_df.append({'county': row[1]['county'], 'district': split + 1}, ignore_index=True)
             print([row[1]['county'], split + 1])
     return district_df
 
 if __name__ == '__main__':
     df = scrape_districts()
-    df['District'] = df['District'].astype(int)
-    df = df[~df['County'].str.contains('Total')]
-    df = df[~df['County'].str.contains('Percentage')]
+    df['district'] = df['district'].astype(int)
+    df = df[~df['county'].str.contains('Total')]
+    df = df[~df['county'].str.contains('Percentage')]
     df.to_csv('2008districts.csv', index=False)
     

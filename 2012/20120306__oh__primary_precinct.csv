@@ -1,4 +1,4 @@
-county,precinct code,precinct name,votes,office,district,candidate,party
+county,precinct_code,precinct_name,votes,office,district,candidate,party
 Hamilton,AAP,CHEVIOT 1-A,21.0,President,01,"Obama, Barack",D
 Hamilton,AAS,CHEVIOT 2-A,5.0,President,01,"Obama, Barack",D
 Hamilton,AAV,CHEVIOT 3-A,10.0,President,01,"Obama, Barack",D

@@ -14,10 +14,10 @@ SOURCE = 'gen06statewide.csv'
 RESULTS = '20061107__OH__general__precinct.csv'
 
 # office: (prefix of the candidate columns, district column)
-OFFICES = {'State Representative': ('OH_REP', 'OH_HOUSE_DISTRICT'),
-           'State Senate': ('OH_SEN', 'OH_SENATE_DISTRICT')}
+OFFICES = {'State Representative': ('oh_rep', 'oh_house_district'),
+           'State Senate': ('oh_sen', 'oh_senate_district')}
 
-PARTIES = {'_D': 'Democratic', '_R': 'Republican', '': 'Non-partisan'}
+PARTIES = {'_d': 'Democratic', '_r': 'Republican', '': 'Non-partisan'}
 
 
 def source_rows(source, office):
@@ -25,13 +25,13 @@ def source_rows(source, office):
     prefix, district = OFFICES[office]
     for suffix, party in PARTIES.items():
         for row in source:
-            candidate = row[f'{prefix}{suffix}_NAME']
-            votes = row[f'{prefix}{suffix}_COUNT']
+            candidate = row[f'{prefix}{suffix}_name']
+            votes = row[f'{prefix}{suffix}_count']
             if candidate and votes:
                 # The results file has a decimal in every district and vote count.
-                yield {'candidate': candidate, 'county': row['COUNTY_NAME'],
+                yield {'candidate': candidate, 'county': row['county_name'],
                        'district': f'{int(row[district])}.0', 'office': office, 'party': party,
-                       'precinct': row['STATE_PRECINCT_CODE'], 'votes': f'{int(votes)}.0'}
+                       'precinct': row['state_precinct_code'], 'votes': f'{int(votes)}.0'}
 
 
 def main():
